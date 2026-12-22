@@ -1,0 +1,13 @@
+<!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width"><title>marked</title><style>
+.vs-list { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: var(--line); border: 1px solid var(--line); }
+.vs-list ul { list-style: none; margin: 0; padding: 12px 14px; background: var(--card); }
+.vs-list li { display: grid; grid-template-columns: 1fr; margin: 0; padding: 5px 0; font-size: 15px; line-height: 1.4; color: var(--ink); }
+.vs-list li::before, .vs-list li::marker { content: none; }
+.vs-list b { font-weight: 500; }
+.vs-list .signal li { grid-template-columns: 22px 1fr; color: var(--mute); }
+.vs-list .signal i { grid-row: 1 / 3; }
+.vs-list .signal span { grid-column: 2; }
+.vs-list .signal .hit { color: var(--head); }
+.vs-list .signal .hit i { width: 12px; height: 12px; margin-top: 4px; background: var(--accent); }
+@media (max-width: 640px) { .vs-list { grid-template-columns: 1fr; } }
+</style><style>:root{--line:#262B33;--card:#101317;--ink:#D8DEE9;--head:#ECEFF4;--mute:#A9AEB7;--accent:#D08770}body{margin:0;background:#0A0B0D;font-family:Inter,sans-serif;padding:16px}.vs-list{grid-template-columns:1fr!important;max-width:420px}</style><div class="vs-list"><ul class="signal"><li><i aria-hidden="true"></i><b>Payroll export</b><span>Finished without errors</span></li><li><i aria-hidden="true"></i><b>Photo resize</b><span>Finished without errors</span></li><li class=hit data-occipital-target="cue"><i aria-hidden="true"></i><b>Invoice import</b><span>Waiting for your approval</span></li><li><i aria-hidden="true"></i><b>Nightly backup</b><span>Finished without errors</span></li><li><i aria-hidden="true"></i><b>Link check</b><span>Running since this morning</span></li><li><i aria-hidden="true"></i><b>Tax summary</b><span>Finished without errors</span></li><li><i aria-hidden="true"></i><b>Contact sync</b><span>Finished without errors</span></li><li class=hit data-occipital-target="cue"><i aria-hidden="true"></i><b>Price update</b><span>Waiting for your approval</span></li><li><i aria-hidden="true"></i><b>Site deploy</b><span>Finished without errors</span></li><li><i aria-hidden="true"></i><b>Email digest</b><span>Running since this morning</span></li></ul></div>
