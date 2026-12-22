@@ -1,13 +1,17 @@
 ---
 name: occipital
-description: Check a web page for reading load and visual clutter with the occipital CLI, a prototype that grades text blocks, box nesting, buried numbers, alignment and predicted attention. Use when asked to run occipital, to grade or compare a page or UI build with it, to fix a failing cwv-* rule, to change or calibrate its limits, to add or remove a check in a fork, or when an occipital run errors, hangs or passes a page it shouldn't.
+description: Learn how to use, extend, and modify the occipital CLI, which checks web pages for reading load and visual clutter. Use when checking a page with it or fixing a cwv-* failure.
+metadata:
+  author: "Mackenzie Bowes mackenzie@mackenziebowes.com"
 ---
 
 # occipital
 
 occipital opens a page in headless Chromium, measures the layout and a screenshot of the first screen, and reports rules named `cwv-*` ("Cortical Web Vitals", unrelated to Google's Core Web Vitals).
 
-It is a prototype and a jig: teams with real users are meant to take it apart, fit it to their own agent system and replace its limits with ones their data supports.
+It is a prototype jig: teams with real users (you) are meant to take it apart, fit it to their own agent system and replace its limits with ones their data supports.
+
+If you don't have users yet, that's fine. The defaults are a good starting spot.
 
 ## What every reader needs
 
