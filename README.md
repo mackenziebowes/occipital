@@ -6,6 +6,8 @@ A prototype that checks a web page for things that make it hard to take in: wall
 
 It opens the page in headless Chromium, measures the layout and a screenshot, and exits `0` for pass or `1` for fail, so an agent can run it in a loop.
 
+![How occipital is used: capture a page, run checks CWV-1 to CWV-5, and loop on FAIL (exit 1) until PASS (exit 0)](docs/hero-jig.png)
+
 ## Install
 
 You need [Rust](https://rustup.rs) and Chromium or Chrome.
@@ -32,6 +34,8 @@ We've only run it on Linux.
 | `marked` | Every job, with the two that need you highlighted | Fails |
 | `short` | The two that need you, then "8 others are fine" | Passes |
 
+![plain, marked, and short job lists compared: at desktop width, plain misses the jobs that need you; marked draws the eye to them but fails the 35-word limit at 54 words; short passes](docs/try-it-triptych.png)
+
 ```console
 $ git clone https://github.com/mackenziebowes/occipital && cd occipital
 $ occipital check examples/job-lists/marked --widths 1440
@@ -45,6 +49,8 @@ The highlight works, but 54 words in one block is still over the limit of 35. Th
 ## What it checks
 
 The rule names start with `cwv`, for "Cortical Web Vitals". They have nothing to do with Google's Core Web Vitals.
+
+![Cortical Web Vitals visual field guide across CWV-1 attention, CWV-2 greeked blur survival, CWV-3 enclosure depth, CWV-4 prose and buried measurements, and CWV-5 alignment](docs/cwv-field-guide.png)
 
 | Check | In plain words | Limit | Shown as |
 |---|---|---|---|
